@@ -1,165 +1,75 @@
 import { Icons } from "@/components/common/icons";
 
-export interface skillsInterface {
-  name: string;
+export interface SkillGroup {
+  category: string;
   description: string;
-  rating: number;
   icon: any;
+  skills: string[];
 }
 
-export const skillsUnsorted: skillsInterface[] = [
+export const skillGroups: SkillGroup[] = [
   {
-    name: "Next.js",
-    description:
-      "Effortlessly build dynamic apps with routing, layouts, loading UI, and API routes.",
-    rating: 5,
-    icon: Icons.nextjs,
+    category: "Languages",
+    description: "The core languages I reach for across the stack.",
+    icon: Icons.code,
+    skills: ["JavaScript", "Python", "C++", "SQL"],
   },
   {
-    name: "React",
-    description:
-      "Craft interactive user interfaces using components, state, props, and virtual DOM.",
-    rating: 5,
-    icon: Icons.react,
+    category: "Frontend",
+    description: "Building responsive, accessible interfaces.",
+    icon: Icons.frontend,
+    skills: ["React.js", "JavaScript", "Responsive Design", "HTML5", "CSS3"],
   },
   {
-    name: "GraphQL",
-    description:
-      "Fetch data precisely with a powerful query language for APIs and runtime execution.",
-    rating: 4,
-    icon: Icons.graphql,
+    category: "Backend",
+    description: "APIs, auth, and data pipelines that hold up in production.",
+    icon: Icons.server,
+    skills: [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "JWT Authentication",
+      "Zod Validation",
+      "File Upload Pipelines",
+    ],
   },
   {
-    name: "Nest.js",
-    description:
-      "Create scalable and modular applications with a progressive Node.js framework.",
-    rating: 4,
-    icon: Icons.nestjs,
+    category: "Databases",
+    description: "Relational and document stores.",
+    icon: Icons.database,
+    skills: ["PostgreSQL", "MongoDB"],
   },
   {
-    name: "express.js",
-    description:
-      "Build web applications and APIs quickly using a fast, unopinionated Node.js framework.",
-    rating: 5,
-    icon: Icons.express,
+    category: "AI / LLM",
+    description: "Integrating language models into real products.",
+    icon: Icons.ai,
+    skills: [
+      "Groq API",
+      "Gemini API",
+      "Prompt Engineering",
+      "LLM Integration",
+      "Scoring Engines",
+    ],
   },
   {
-    name: "Node.js",
-    description:
-      "Run JavaScript on the server side, enabling dynamic and responsive applications.",
-    rating: 5,
-    icon: Icons.nodejs,
+    category: "Developer Tools",
+    description: "Day-to-day workflow and tooling.",
+    icon: Icons.tools,
+    skills: ["Git", "GitHub", "Postman", "Multer", "Nodemon"],
   },
   {
-    name: "MongoDB",
-    description:
-      "Store and retrieve data seamlessly with a flexible and scalable NoSQL database.",
-    rating: 5,
-    icon: Icons.mongodb,
-  },
-  {
-    name: "Typescript",
-    description:
-      "Enhance JavaScript with static types, making code more understandable and reliable.",
-    rating: 5,
-    icon: Icons.typescript,
-  },
-  {
-    name: "Javascript",
-    description:
-      "Create interactive and dynamic web experiences with the versatile scripting language.",
-    rating: 5,
-    icon: Icons.javascript,
-  },
-  {
-    name: "HTML 5",
-    description:
-      "Structure web content beautifully with the latest version of HyperText Markup Language.",
-    rating: 4,
-    icon: Icons.html5,
-  },
-  {
-    name: "CSS 3",
-    description:
-      "Style web pages creatively with the latest iteration of Cascading Style Sheets.",
-    rating: 4,
-    icon: Icons.css3,
-  },
-  {
-    name: "React Native",
-    description:
-      "Develop cross-platform mobile apps using React for consistent and engaging experiences.",
-    rating: 4,
-    icon: Icons.react,
-  },
-  {
-    name: "Angular",
-    description:
-      "Build dynamic web apps with a TypeScript-based open-source framework by Google.",
-    rating: 3,
-    icon: Icons.angular,
-  },
-  {
-    name: "Redux",
-    description:
-      "Manage app state effectively using a predictable and centralized state container.",
-    rating: 4,
-    icon: Icons.redux,
-  },
-  {
-    name: "Socket.io",
-    description:
-      "Enable real-time, bidirectional communication between clients and servers effortlessly.",
-    rating: 3,
-    icon: Icons.socketio,
-  },
-  {
-    name: "Material UI",
-    description:
-      "Create stunning and responsive UIs with a popular React UI framework.",
-    rating: 4,
-    icon: Icons.mui,
-  },
-
-  {
-    name: "Tailwind CSS",
-    description:
-      "Design beautiful, modern websites faster with a utility-first CSS framework.",
-    rating: 5,
-    icon: Icons.tailwindcss,
-  },
-  {
-    name: "AWS",
-    description:
-      "Utilize Amazon Web Services to build and deploy scalable, reliable, and secure applications.",
-    rating: 3,
-    icon: Icons.amazonaws,
-  },
-  {
-    name: "Bootstrap",
-    description:
-      "Quickly create responsive and appealing web designs using a popular CSS framework.",
-    rating: 2,
-    icon: Icons.bootstrap,
-  },
-  {
-    name: "MySQL",
-    description:
-      "Manage and organize relational databases efficiently for data-driven applications.",
-    rating: 2,
-    icon: Icons.mysql,
-  },
-  {
-    name: "Netlify",
-    description:
-      "Manage and organize relational databases efficiently for data-driven applications.",
-    rating: 4,
-    icon: Icons.netlify,
+    category: "Concepts",
+    description: "Foundations that keep systems clean and maintainable.",
+    icon: Icons.concepts,
+    skills: [
+      "Data Structures & Algorithms",
+      "Clean Architecture",
+      "Service Layer Design",
+    ],
   },
 ];
 
-export const skills = skillsUnsorted
-  .slice()
-  .sort((a, b) => b.rating - a.rating);
-
-export const featuredSkills = skills.slice(0, 6);
+// A flat, de-duplicated list of every skill — handy for SEO keywords and chips.
+export const allSkills: string[] = Array.from(
+  new Set(skillGroups.flatMap((group) => group.skills))
+);

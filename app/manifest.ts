@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Naman Barkiya | Applied AI Engineer",
-    short_name: "Naman Barkiya",
+    name: "Aditya Kumar Pandey | Full Stack Developer & AI Engineer",
+    short_name: "Aditya Pandey",
     description:
-      "Naman Barkiya - Applied AI Engineer working at the intersection of AI, data, and scalable software systems.",
+      "Aditya Kumar Pandey - Full Stack Developer & AI Engineer building intelligent web applications with React, Node.js, PostgreSQL, and modern AI systems.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",
@@ -27,7 +27,7 @@ export default function manifest(): MetadataRoute.Manifest {
       "portfolio",
       "ai",
       "software engineering",
-      "machine learning",
+      "full stack development",
       "developer",
       "web development",
     ],

@@ -18,68 +18,61 @@ export const pagesConfig: PagesConfig = {
     description: "Welcome to my portfolio website.",
     metadata: {
       title: "Home",
-      description: "Naman Barkiya's portfolio website.",
+      description: "Aditya Kumar Pandey's portfolio website.",
     },
   },
   skills: {
-    title: "Skills",
-    description: "Key skills that define my professional identity.",
+    title: "Technical Skills",
+    description:
+      "The languages, frameworks, and tools I use to ship full-stack and AI products.",
     metadata: {
       title: "Skills",
       description:
-        "Naman Barkiya's key skills that define his professional identity.",
+        "Aditya Kumar Pandey's technical skills across full-stack development, backend engineering, and AI/LLM systems.",
     },
   },
   projects: {
-    title: "Projects",
-    description: "Showcasing impactful projects and technical achievements.",
+    title: "Featured Projects",
+    description:
+      "AI-powered, full-stack products — from resume intelligence to sustainable commerce.",
     metadata: {
       title: "Projects",
-      description: "Naman Barkiya's projects in building web applications.",
+      description:
+        "Aditya Kumar Pandey's projects in AI-powered, full-stack web development.",
     },
   },
   contact: {
     title: "Contact",
-    description: "Let's connect and explore collaborations.",
+    description: "Let's build something impactful.",
     metadata: {
       title: "Contact",
-      description: "Contact Naman Barkiya.",
+      description: "Get in touch with Aditya Kumar Pandey.",
     },
   },
-  contributions: {
-    title: "Contributions",
-    description: "Open-source contributions and community involvement.",
+  research: {
+    title: "Research Publication",
+    description: "Peer-contributed research at the intersection of NLP and ML.",
     metadata: {
-      title: "Contributions",
+      title: "Research",
       description:
-        "Naman Barkiya's open-source contributions and community involvement.",
+        "Aditya Kumar Pandey's research publication — Aletheia, an AI-powered fake news detector.",
     },
   },
   resume: {
     title: "Resume",
-    description: "Naman Barkiya's resume.",
+    description: "Aditya Kumar Pandey's resume.",
     metadata: {
       title: "Resume",
-      description: "Naman Barkiya's resume.",
-    },
-  },
-  blogs: {
-    title: "Blogs",
-    description:
-      "Thoughts on AI, software engineering, and building in public.",
-    metadata: {
-      title: "Blogs",
-      description:
-        "Naman Barkiya's blog — thoughts on AI, software engineering, and building in public.",
+      description: "Aditya Kumar Pandey's resume.",
     },
   },
   experience: {
     title: "Experience",
-    description: "Professional journey and career timeline.",
+    description: "Internship experience across product, AI, and frontend teams.",
     metadata: {
       title: "Experience",
       description:
-        "Naman Barkiya's professional journey and experience timeline.",
+        "Aditya Kumar Pandey's professional journey and experience timeline.",
     },
   },
 };

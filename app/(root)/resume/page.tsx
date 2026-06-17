@@ -1,10 +1,8 @@
-"use client";
 import { redirect } from "next/navigation";
-import { useEffect } from "react";
+
+import { siteConfig } from "@/config/site";
 
 export default function ResumePage() {
-  useEffect(() => {
-    redirect(process.env.NEXT_PUBLIC_RESUME_LINK || "/");
-  }, []);
-  return <div>Redirecting to the resume...</div>;
+  // Resume PDF lives at /public/resume.pdf — see siteConfig.resume.
+  redirect(siteConfig.resume);
 }

@@ -60,7 +60,14 @@ export type ValidSkills =
   | "FastAPI"
   | "SQL"
   | "NoSQL"
-  | "Framer Motion";
+  | "Framer Motion"
+  | "REST APIs"
+  | "Groq API"
+  | "Gemini API"
+  | "JWT"
+  | "Zod"
+  | "Web Scraping"
+  | "C++";
 
 export type ValidCategory =
   | "Full Stack"
@@ -69,6 +76,7 @@ export type ValidCategory =
   | "UI/UX"
   | "Web Dev"
   | "Mobile Dev"
+  | "AI/ML"
   | "3D Modeling";
 
 export type ValidExpType = "Personal" | "Professional";
@@ -79,6 +87,5 @@ export type ValidPages =
   | "projects"
   | "experience"
   | "contact"
-  | "contributions"
-  | "resume"
-  | "blogs";
+  | "research"
+  | "resume";

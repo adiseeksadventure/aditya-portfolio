@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none" role="img" aria-label="EcoMatch">
+  <defs>
+    <linearGradient id="em-bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1120"/>
+      <stop offset="1" stop-color="#0F1F1A"/>
+    </linearGradient>
+    <radialGradient id="em-glow" cx="0" cy="0" r="1" gradientTransform="translate(960 130) rotate(130) scale(560)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10B981" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#em-bg)"/>
+  <rect width="1200" height="630" fill="url(#em-glow)"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <text x="80" y="250" fill="#34D399" font-size="26" font-weight="600" letter-spacing="6">SUSTAINABLE COMMERCE · AI</text>
+    <text x="78" y="360" fill="#F8FAFC" font-size="116" font-weight="800" letter-spacing="-2">EcoMatch</text>
+    <text x="80" y="430" fill="#94A3B8" font-size="34" font-weight="500">Carbon-aware product recommendations</text>
+    <g font-size="22" font-weight="600" fill="#34D399">
+      <rect x="80" y="476" width="208" height="48" rx="24" fill="#34D399" fill-opacity="0.10" stroke="#10B981" stroke-opacity="0.4"/>
+      <text x="106" y="506">Recommendation Engine</text>
+      <rect x="304" y="476" width="150" height="48" rx="24" fill="#34D399" fill-opacity="0.10" stroke="#10B981" stroke-opacity="0.4"/>
+      <text x="330" y="506">MongoDB</text>
+      <rect x="470" y="476" width="170" height="48" rx="24" fill="#34D399" fill-opacity="0.10" stroke="#10B981" stroke-opacity="0.4"/>
+      <text x="496" y="506">Web Scraping</text>
+    </g>
+  </g>
+</svg>

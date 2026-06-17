@@ -1,3 +1,4 @@
+import { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { redirect } from "next/navigation";
@@ -18,7 +19,31 @@ interface ProjectPageProps {
   }>;
 }
 
-const githubUsername = "namanbarkiya";
+export async function generateMetadata({
+  params,
+}: ProjectPageProps): Promise<Metadata> {
+  const { projectId } = await params;
+  const project = Projects.find((val) => val.id === projectId);
+
+  if (!project) {
+    return { title: "Project Not Found" };
+  }
+
+  return {
+    title: `${project.companyName} | Projects`,
+    description: project.shortDescription,
+    keywords: [project.companyName, ...project.techStack, ...project.category],
+    alternates: {
+      canonical: `${siteConfig.url}/projects/${projectId}`,
+    },
+    openGraph: {
+      title: `${project.companyName} | ${siteConfig.authorName}`,
+      description: project.shortDescription,
+      url: `${siteConfig.url}/projects/${projectId}`,
+      type: "article",
+    },
+  };
+}
 
 export default async function Project({ params }: ProjectPageProps) {
   const { projectId } = await params;
@@ -69,18 +94,20 @@ export default async function Project({ params }: ProjectPageProps) {
         <div className="mt-4 flex space-x-4">
           <Link
             href={siteConfig.links.github}
+            target="_blank"
+            rel="noreferrer"
             className="flex items-center space-x-2 text-sm"
           >
             <Image
               src={profileImg}
-              alt={"naman"}
+              alt={siteConfig.authorName}
               width={42}
               height={42}
-              className="rounded-full bg-background"
+              className="h-[42px] w-[42px] rounded-full border border-border object-cover"
             />
 
             <div className="flex-1 text-left leading-tight">
-              <p className="font-medium">{"Naman Barkiya"}</p>
+              <p className="font-medium">{siteConfig.authorName}</p>
               <p className="text-[12px] text-muted-foreground">
                 @{siteConfig.username}
               </p>
